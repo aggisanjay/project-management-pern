@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "codex/review-repository-for-project-errors",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "codex/review-repository-for-project-errors": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "codex/review-repository-for-project-errors",
+    "origin"
+  ]
+}
