@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "postinstall": "npx prisma generate",
-    "start": "prisma generate && node server.js",
-    "dev": "nodemon server.js"
+    "start": "node init && prisma generate && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "keywords": [],
   "author": "",
